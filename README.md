@@ -48,7 +48,7 @@ automacao-cadastro-relatorios/
 **1. Clone o repositório**
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git (https://github.com/LuizVictorCaetano/automacao-cadastro-relatorios)
 ```
 
 **2. Entre na pasta do projeto**
